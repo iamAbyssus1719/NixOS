@@ -1,0 +1,11 @@
+{ pkgs, ... }:
+
+{
+  # Essential applications and utilities.
+  environment.systemPackages = with pkgs; [
+    neovim
+    kitty
+    firefox
+    tree
+  ];
+}

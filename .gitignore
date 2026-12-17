@@ -1,0 +1,7 @@
+{
+    description = "NixOS configuration - Abyssus1719";
+
+    input = {
+        nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+    };
+}
