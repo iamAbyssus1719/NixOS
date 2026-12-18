@@ -12,7 +12,7 @@
     shellAliases = {
       ll = "ls -lah";
       update = "sudo nix flake update";
-      rebuild = "sudo nixos-rebuild switch --flake /etc/nixos#nixos";
+      rebuild = "sudo nixos-rebuild switch --flake .#my-nixos";
       test-build = "nix --extra-experimental-features 'nix-command flakes' flake check /etc/nixos";
     };
 

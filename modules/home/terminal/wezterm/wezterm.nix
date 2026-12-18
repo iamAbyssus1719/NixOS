@@ -37,7 +37,7 @@
 
         -- Font settings.
         font = wezterm.font("Inconsolata", { weight = "ExtraBold" }),
-        font_size = 17,
+        font_size = 15,
 
         -- Cursor.
         default_cursor_style = "BlinkingBar",

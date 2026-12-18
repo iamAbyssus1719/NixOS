@@ -1,0 +1,5 @@
+{
+  imports = [
+    ./gvfs.nix
+  ];
+}

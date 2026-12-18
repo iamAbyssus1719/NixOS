@@ -3,5 +3,7 @@
     ./desktop
     ./terminal
     ./shell
+    ./applications
+    ./core
   ];
 }
