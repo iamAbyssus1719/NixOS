@@ -5,5 +5,6 @@
     ./shell
     ./applications
     ./core
+    ./theme
   ];
 }
