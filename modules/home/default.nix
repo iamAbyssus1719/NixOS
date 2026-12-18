@@ -1,9 +1,7 @@
 {
   imports = [
     ./desktop
-    # Development
-    # Applications
-    # Terminal
-    # Theme
+    ./terminal
+    ./shell
   ];
 }
