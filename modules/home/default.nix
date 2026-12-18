@@ -1,6 +1,6 @@
 {
   imports = [
-    # Desktop
+    ./desktop
     # Development
     # Applications
     # Terminal
