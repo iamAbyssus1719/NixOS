@@ -7,5 +7,6 @@
     kitty
     firefox
     tree
+    spotify
   ];
 }
