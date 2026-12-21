@@ -9,5 +9,6 @@
     tree
     spotify
     jq
+    cava
   ];
 }
