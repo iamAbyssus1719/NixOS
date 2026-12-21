@@ -8,5 +8,6 @@
     firefox
     tree
     spotify
+    jq
   ];
 }

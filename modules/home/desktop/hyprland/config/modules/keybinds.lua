@@ -13,6 +13,8 @@ hl.bind(mainMod .. " + M",      hl.dsp.exit())
 hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd("luciole"))
 hl.bind(mainMod .. " + L",      hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind(mainMod .. " + F",      hl.dsp.exec_cmd("firefox"))
+hl.bind(mainMod .. " + V",      hl.dsp.exec_cmd("bash ~/etc/nixos/modules/home/desktop/hyprland/config/scripts/Flotantes.sh"))
+
 
 -- Mover el foco
 hl.bind(mainMod .. " + left",   hl.dsp.focus({ direction = "left" }))

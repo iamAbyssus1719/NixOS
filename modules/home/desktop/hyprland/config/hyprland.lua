@@ -21,3 +21,5 @@ require("modules.windowrules")
 
 -- Startup
 require("modules.autostart")
+-- For Noctalia Color templates
+require("noctalia").apply_theme()

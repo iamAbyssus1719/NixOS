@@ -18,6 +18,7 @@
     luciole = {
       url = "github:noctalia-dev/luciole";
     };
+
   };
 
   outputs = { self, nixpkgs, home-manager, ... }@inputs: {
@@ -26,6 +27,7 @@
 
       modules = [
         ./hosts/nixos/default.nix
+        
 
         # Home Manager integration
         home-manager.nixosModules.home-manager
