@@ -11,5 +11,6 @@
   # Install required fonts.
   home.packages = with pkgs; [
     inconsolata
+    nunito
   ];
 }

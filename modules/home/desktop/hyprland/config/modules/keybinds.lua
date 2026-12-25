@@ -14,6 +14,7 @@ hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd("luciole"))
 hl.bind(mainMod .. " + L",      hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind(mainMod .. " + F",      hl.dsp.exec_cmd("firefox"))
 hl.bind(mainMod .. " + V",      hl.dsp.exec_cmd("bash ~/etc/nixos/modules/home/desktop/hyprland/config/scripts/Flotantes.sh"))
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("qs -c radial ipc call radial toggle"))
 
 
 -- Mover el foco
