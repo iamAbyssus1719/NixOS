@@ -5,6 +5,6 @@
 -- /_/  |_\__,_/\__/\____/____/\__/\__,_/_/   \__/  
                                                  
 hl.on("hyprland.start", function()
-    hl.exec_cmd("noctalia")
+    hl.exec_cmd("dms run")
     hl.exec_cmd("qs -c radial -d")
 end)

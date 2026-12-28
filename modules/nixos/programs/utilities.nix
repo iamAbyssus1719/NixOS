@@ -10,5 +10,11 @@
     spotify
     jq
     cava
+    nixfmt
+
+    # Developmnet
+    nodejs
+    php
+    curl
   ];
 }

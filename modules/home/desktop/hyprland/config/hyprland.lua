@@ -23,3 +23,10 @@ require("modules.windowrules")
 require("modules.autostart")
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
+
+-- DMS Include Configs
+require("dms.windowrules")
+require("dms.binds")
+require("dms.binds-user")
+require("dms.outputs")
+require("dms.animations")

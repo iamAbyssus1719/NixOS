@@ -1,10 +1,7 @@
-# Nix build outputs
 /result
 /result-*
 
-# Editor files
 .vscode/
 *.swp
 
-# Local environment files
 .env

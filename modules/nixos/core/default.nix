@@ -5,5 +5,6 @@
     ./networking.nix
     ./nix.nix
     ./users.nix
+    ./overlays.nix
   ];
 }

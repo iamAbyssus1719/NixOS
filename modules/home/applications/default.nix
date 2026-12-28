@@ -1,5 +1,6 @@
 {
   imports = [
     ./luciole
+    ./vscode
   ];
 }

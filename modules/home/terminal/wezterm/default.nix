@@ -12,5 +12,6 @@
   home.packages = with pkgs; [
     inconsolata
     nunito
+    nerd-fonts.inconsolata
   ];
 }
