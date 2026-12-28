@@ -1,0 +1,14 @@
+{
+    "primary": "#87B158",
+    "onPrimary": "#282828",
+    "secondary": "#83A598",
+    "tertiary": "#D3869B",
+    "background": "#282828",
+    "onBackground": "#EBDBB2",
+    "surface": "#282828",
+    "onSurface": "#EBDBB2",
+    "surfaceVariant": "#3C3836",
+    "onSurfaceVariant": "#D5C4A1",
+    "outline": "#928374",
+    "error": "#FB4934"
+}

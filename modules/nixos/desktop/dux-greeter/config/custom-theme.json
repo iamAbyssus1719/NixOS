@@ -1,0 +1,31 @@
+{
+    "id": "abyssus-gruvbox",
+    "name": "Abyssus Gruvbox",
+    "version": "1.0.0",
+    "author": "Abyssus1719",
+    "description": "Gruvbox Dark Hard with green accents",
+    "dark": {
+        "primary": "#87B158",
+        "primaryText": "#1D2021",
+        "primaryContainer": "#454B1B",
+        "primaryContainerText": "#EBDBB2",
+        "secondary": "#83A598",
+        "secondaryText": "#1D2021",
+        "tertiary": "#D3869B",
+        "tertiaryText": "#1D2021",
+        "surface": "#1D2021",
+        "surfaceText": "#EBDBB2",
+        "surfaceVariant": "#282828",
+        "surfaceVariantText": "#D5C4A1",
+        "background": "#1D2021",
+        "backgroundText": "#EBDBB2",
+        "outline": "#928374",
+        "surfaceContainer": "#282828",
+        "surfaceContainerHigh": "#3C3836",
+        "surfaceContainerHighest": "#504945",
+        "error": "#FB4934",
+        "warning": "#FABD2F",
+        "info": "#83A598"
+    },
+    "light": {}
+}

@@ -12,6 +12,7 @@
   bradlc.vscode-tailwindcss
   dbaeumer.vscode-eslint
   mhutchie.git-graph
+  ms-ceintl.vscode-language-pack-es
 ])
 
 ++ (with pkgs.nix-vscode-extensions.vscode-marketplace-release; [
