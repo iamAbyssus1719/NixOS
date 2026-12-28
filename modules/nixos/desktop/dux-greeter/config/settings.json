@@ -1,8 +1,0 @@
-{
-    "currentThemeName": "custom",
-    "currentThemeCategory": "registry",
-    "customThemeFile": "/var/lib/dms-greeter/custom-theme.json",
-    "buttonColorMode": "primary",
-    "greeterRememberLastUser": true,
-    "greeterRememberLastSession": true
-}

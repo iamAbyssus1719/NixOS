@@ -5,18 +5,6 @@
   ...
 }:
 
-let
-  config = ./config;
-
-  session = pkgs.writeText "session.json" (
-    builtins.toJSON (
-      (builtins.fromJSON (builtins.readFile ./config/session.json))
-      // {
-        wallpaperPath = "${./assets/wallpaper.png}";
-      }
-    )
-  );
-in
 {
   imports = [
     inputs.dux-greeter.nixosModules.default
@@ -27,26 +15,26 @@ in
     defaultSession = "hyprland";
   };
 
+  environment.systemPackages = [
+    pkgs.bibata-cursors
+  ];
+
+  environment.pathsToLink = [
+    "/share/icons"
+  ];
+
   programs.dms-greeter = {
     enable = true;
-    compositor.name = "hyprland";
+    configHome = "/home/abyssus1719";
+
+    compositor = {
+      name = "hyprland";
+      customConfig = builtins.readFile ./config/hyprland.lua;
+    };
   };
 
-  systemd.services.greetd.preStart = lib.mkForce ''
-    install -d -m 0755 /var/lib/dms-greeter
-
-    install -m 0644 ${config}/settings.json \
-      /var/lib/dms-greeter/settings.json
-
-    install -m 0644 ${session} \
-      /var/lib/dms-greeter/session.json
-
-    install -m 0644 ${config}/colors.json \
-      /var/lib/dms-greeter/colors.json
-
-    install -m 0644 ${config}/custom-theme.json \
-      /var/lib/dms-greeter/custom-theme.json
-
-    chown greeter: /var/lib/dms-greeter/{settings,session,colors,custom-theme}.json
+  systemd.services.greetd.preStart = lib.mkBefore ''
+    rm -f /var/lib/dms-greeter/session.json
+    rm -f /var/lib/dms-greeter/settings.json
   '';
 }
