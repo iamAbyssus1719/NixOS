@@ -1,9 +1,4 @@
-{
-  inputs,
-  pkgs,
-  lib,
-  ...
-}:
+{ inputs, pkgs, lib, ... }:
 
 {
   imports = [
@@ -15,13 +10,10 @@
     defaultSession = "hyprland";
   };
 
-  environment.systemPackages = [
-    pkgs.bibata-cursors
-  ];
-
-  environment.pathsToLink = [
-    "/share/icons"
-  ];
+  environment = {
+    systemPackages = [ pkgs.bibata-cursors ];
+    pathsToLink = [ "/share/icons" ];
+  };
 
   programs.dms-greeter = {
     enable = true;
@@ -33,6 +25,7 @@
     };
   };
 
+  # Remove stale copies before the upstream DMS sync runs.
   systemd.services.greetd.preStart = lib.mkBefore ''
     rm -f /var/lib/dms-greeter/session.json
     rm -f /var/lib/dms-greeter/settings.json

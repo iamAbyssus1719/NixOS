@@ -5,6 +5,6 @@
     enable = true;
     package = pkgs.fastfetch;
 
-    settings = import ./config/fastfetch.nix;
+    settings = import ./fastfetch.nix;
   };
 }

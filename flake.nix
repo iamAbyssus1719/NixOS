@@ -38,7 +38,6 @@
 
   outputs =
     {
-      self,
       nixpkgs,
       home-manager,
       ...
@@ -55,14 +54,12 @@
           home-manager.nixosModules.home-manager
 
           {
-            home-manager.useGlobalPkgs = true;
-            home-manager.useUserPackages = true;
-
-            home-manager.extraSpecialArgs = {
-              inherit inputs;
+            home-manager = {
+              useGlobalPkgs = true;
+              useUserPackages = true;
+              extraSpecialArgs = { inherit inputs; };
+              users.abyssus1719 = import ./home/abyssus1719;
             };
-
-            home-manager.users.abyssus1719 = import ./home/abyssus1719;
           }
         ];
       };

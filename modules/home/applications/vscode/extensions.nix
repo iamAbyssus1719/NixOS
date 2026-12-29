@@ -1,6 +1,8 @@
 { pkgs }:
 
-(with pkgs.vscode-extensions; [
+with pkgs.vscode-extensions;
+
+[
   jnoortheen.nix-ide
   ms-python.python
   esbenp.prettier-vscode
@@ -13,8 +15,6 @@
   dbaeumer.vscode-eslint
   mhutchie.git-graph
   ms-ceintl.vscode-language-pack-es
-])
-
-++ (with pkgs.nix-vscode-extensions.vscode-marketplace-release; [
-  jonathanharty.gruvbox-material-icon-theme
-])
+  # Extension from VS Code Marketplace
+  pkgs.nix-vscode-extensions.vscode-marketplace-release.jonathanharty.gruvbox-material-icon-theme
+]

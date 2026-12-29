@@ -3,7 +3,7 @@
 {
   imports = [
     inputs.luciole.homeModules.default
-    ./config/luciole.nix
+    ./luciole.nix
   ];
 
   # Enable and install Luciole.
